@@ -49,6 +49,7 @@ android_app {
     // Kotlin module that depends on androidx.compose.runtime_runtime.
 
     privileged: true,
+    certificate: "platform",
     platform_apis: true,
     system_ext_specific: true,
 

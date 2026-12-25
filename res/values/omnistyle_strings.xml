@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="omnistyle_browse_header">Header image packs</string>
+    <string name="omnistyle_pick_header">Pick header image</string>
+    <string name="omnistyle_browse_theme_header">Browse header packs</string>
+    <string name="omnistyle_custom_header_image_notice">Header image applied</string>
+    <string name="omnistyle_navigate_up">Navigate up</string>
+    <string name="omnistyle_header_empty_title">No header packs</string>
+    <string name="omnistyle_header_empty_summary">Install or enable a header pack to customize the Quick Settings header.</string>
+    <string name="omnistyle_header_pack_empty">This pack has no header images.</string>
+    <string name="omnistyle_header_current">Current</string>
+    <string name="omnistyle_header_pack_summary">%1$s · %2$s</string>
+    <plurals name="omnistyle_header_count">
+        <item quantity="one">%d image</item>
+        <item quantity="other">%d images</item>
+    </plurals>
+</resources>

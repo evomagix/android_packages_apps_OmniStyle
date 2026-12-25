@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="omnistyle_browse_header">Packs de cabeceras QS</string>
+    <string name="omnistyle_pick_header">Elegir imagen de cabecera</string>
+    <string name="omnistyle_browse_theme_header">Explorar packs de cabeceras</string>
+    <string name="omnistyle_custom_header_image_notice">Imagen de cabecera aplicada</string>
+    <string name="omnistyle_navigate_up">Volver</string>
+    <string name="omnistyle_header_empty_title">Sin packs de cabeceras</string>
+    <string name="omnistyle_header_empty_summary">Instala o activa un pack para personalizar la cabecera del Panel Rápido.</string>
+    <string name="omnistyle_header_pack_empty">Este pack no contiene imágenes de cabecera.</string>
+    <string name="omnistyle_header_current">Actual</string>
+    <string name="omnistyle_header_pack_summary">%1$s · %2$s</string>
+    <plurals name="omnistyle_header_count">
+        <item quantity="one">%d imagen</item>
+        <item quantity="other">%d imágenes</item>
+    </plurals>
+</resources>
